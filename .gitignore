@@ -1,0 +1,34 @@
+# Build directory
+build/
+
+# macOS
+.DS_Store
+
+# Compiled objects
+*.o
+*.elf
+*.bin
+*.uf2
+*.hex
+*.map
+*.dis
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake.in
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*~
